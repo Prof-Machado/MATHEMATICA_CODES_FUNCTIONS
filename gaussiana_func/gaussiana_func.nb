@@ -34,7 +34,7 @@ Cell["", "Text",
 Cell[CellGroupData[{
 
 Cell[TextData[{
- StyleBox["FUN\[CapitalCCedilla]\[CapitalATilde]O EXPONENCIAL",
+ StyleBox["FUN\[CapitalCCedilla]\[CapitalATilde]O GAUSSIANA",
   FontSize->60,
   FontWeight->"Bold"],
  StyleBox[" ",
