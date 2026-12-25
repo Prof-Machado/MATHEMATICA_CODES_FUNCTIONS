@@ -21,7 +21,7 @@ Estudo de funções modeladas no Wolfram Mathematica.
 | [`gaussiana_func`](gaussiana_func/) | Gaussiana |
 | [`hyperbolica_func`](hyperbolica_func/) | Hiperbólica |
 
-Cada pasta tem um notebook `.nb`: abra no Mathematica e avalie as células (Shift+Enter).
+Cada pasta tem um notebook `.nb`: abra no Mathematica e avalie as células (Shift+Enter). Quem não tem licença do Mathematica pode usar o [Wolfram Engine](https://www.wolfram.com/engine/), gratuito para uso em desenvolvimento.
 
 <!-- REPOS -->
 ---
