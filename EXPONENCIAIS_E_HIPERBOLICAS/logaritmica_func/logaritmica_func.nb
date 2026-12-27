@@ -1,0 +1,42 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 13.1' *)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["MACHADO,  M. Y. M.", "Title"],
+Cell["", "Text"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+Cell["FUNCAO LOGARITMICA RADIAL", "Title"],
+
+Cell["g(x,y,phase) = Log[ Sqrt[x^2+y^2] + phase + 1 ]\n\nPar da funcao exponencial desta pasta: a exponencial decai para zero quando o raio cresce, o logaritmo cresce sem limite, mas cada vez mais devagar. O +1 dentro do Log evita a singularidade em r=0 (Log[0] = -Infinity), garantindo que a funcao fique bem definida em toda a malha x,y.", "Text"],
+
+Cell[CellGroupData[{
+Cell["Definicao e grafico 3D", "Section"],
+
+Cell["g[x_, y_, phase_] := Log[Sqrt[x^2 + y^2] + phase + 1]", "Input"],
+
+Cell["Manipulate[\n Plot3D[g[x, y, phase], {x, -10, 10}, {y, -10, 10},\n  PlotRange -> All, ColorFunction -> \"Rainbow\", Mesh -> None,\n  AxesLabel -> {\"x\", \"y\", \"g\"}],\n {phase, 0, 2 Pi}\n]", "Input"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+Cell["Verificacao simbolica (D[] e Integrate[])", "Section"],
+
+Cell["(* Gradiente analitico, para conferir contra uma formula feita a mao, como as outras pastas desta colecao ja fazem com gradSafe *)\ngradx = D[g[x, y, phase], x]\ngrady = D[g[x, y, phase], y]\n(* Esperado: gradx = x/(Sqrt[x^2+y^2]*(1+phase+Sqrt[x^2+y^2])), simetrico em y *)", "Input"],
+
+Cell["(* Integral radial do logaritmo puro (sem o deslocamento x,y,phase), caso classico de calculo: Integrate[Log[t],{t,1,E}] deve dar exatamente 1 - serve de checagem rapida de que o Integrate[] do Mathematica esta calculando log natural, nao log10 *)\nIntegrate[Log[t], {t, 1, E}]", "Input"],
+
+Cell["Confirmado por fora do notebook (wolframscript, kernel limpo): gradx = x/(Sqrt[x^2+y^2]*(1+phase+Sqrt[x^2+y^2])) e a integral de Log[t] de 1 a E vale exatamente 1 - ambos batem com a conta feita a mao (regra da cadeia e integracao por partes de Log[t], respectivamente).", "Text"]
+}, Open  ]]
+
+}, Open  ]]
+
+}]
+(* End of Notebook Content *)
