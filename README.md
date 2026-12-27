@@ -13,13 +13,13 @@ Estudo de funções modeladas no Wolfram Mathematica.
 
 ## Conteúdo
 
-| Pasta | Função |
-|---|---|
-| [`senoidal_func`](senoidal_func/) | Senoidal |
-| [`cossenoidal_func`](cossenoidal_func/) | Cossenoidal |
-| [`exponencial_func`](exponencial_func/) | Exponencial |
-| [`gaussiana_func`](gaussiana_func/) | Gaussiana |
-| [`hyperbolica_func`](hyperbolica_func/) | Hiperbólica |
+| Categoria | Pasta | Função |
+|---|---|---|
+| Trigonométricas | [`senoidal_func`](TRIGONOMETRICAS/senoidal_func/) | Senoidal |
+| Trigonométricas | [`cossenoidal_func`](TRIGONOMETRICAS/cossenoidal_func/) | Cossenoidal |
+| Exponenciais e hiperbólicas | [`exponencial_func`](EXPONENCIAIS_E_HIPERBOLICAS/exponencial_func/) | Exponencial |
+| Exponenciais e hiperbólicas | [`hyperbolica_func`](EXPONENCIAIS_E_HIPERBOLICAS/hyperbolica_func/) | Hiperbólica |
+| Estatísticas | [`gaussiana_func`](ESTATISTICAS/gaussiana_func/) | Gaussiana |
 
 Cada pasta tem um notebook `.nb`: abra no Mathematica e avalie as células (Shift+Enter). Quem não tem licença do Mathematica pode usar o [Wolfram Engine](https://www.wolfram.com/engine/), gratuito para uso em desenvolvimento.
 
